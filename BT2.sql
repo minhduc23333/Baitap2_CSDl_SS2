@@ -1,0 +1,10 @@
+create table CUSTOMERS(
+	CustomerID int primary key,
+    fullname varchar(100),
+    email varchar(100),
+    age int
+);
+
+ALTER TABLE CUSTOMERS MODIFY Email VARCHAR(100) NOT NULL UNIQUE;
+ALTER TABLE CUSTOMERS MODIFY FullName VARCHAR(100) NOT NULL;
+ALTER TABLE CUSTOMERS ADD CONSTRAINT CHECK_Age CHECK (Age > 0);
